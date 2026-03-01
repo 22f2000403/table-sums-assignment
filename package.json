@@ -1,0 +1,12 @@
+{
+  "name": "playwright-scraper",
+  "version": "1.0.0",
+  "description": "Scrape table sums",
+  "main": "scrape.js",
+  "scripts": {
+    "start": "node scrape.js"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}
